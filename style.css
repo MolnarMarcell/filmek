@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Oswald:wght@200..700&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+
 body {
     font-family: Arial, sans-serif;
     margin: 20px;
@@ -16,8 +18,20 @@ h1 {
     background-color: #fff;
     border-radius: 9px;
     box-shadow: 2px 2px 12px rgba(0, 0, 0, 0.1);
+    font-family: "Oswald", sans-serif;
+    font-weight: 100;
 }
 
 .filmek-kontener {
+    width: 30%;
     background-color: #ffffff;
+}
+
+.filmdiv {
+    border: 1px solid #ddd;
+    padding: 8px;
+    margin: 5px 0;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
 }
