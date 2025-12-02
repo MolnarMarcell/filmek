@@ -20,17 +20,15 @@ const kedvencekKontener = document.querySelector('.kedvencek-kontener');
 
 movies.forEach(movie => {
     const filmdiv = document.createElement('div');
-    filmdiv.style.border = "1px solid black";
-    filmdiv.style.margin = "10px";
-    filmdiv.style.padding = "10px";
+    filmdiv.style.padding = "0.75px";
+    filmdiv.style.margin = "0px";
+    filmdiv.style.height = "50px";
     const kedvencekGomb = document.createElement('span');
     kedvencekGomb.style.cursor = "pointer";
-    kedvencekGomb.innerHTML = '&#10025;'; // Star character
-    filmdiv.innerHTML = `<h4>${movie.title} (${movie.year}) - ${movie.genre}</h4>`;
-    kedvencekGomb.addEventListener('click', () => {
-        kedvencekKontener.appendChild(filmdiv);
-        kedvencekGomb.remove();
-    });
-    filmdiv.appendChild(kedvencekGomb);
+    kedvencekGomb.innerHTML = '&#10025;';
+    filmdiv.innerHTML = `<h4>${movie.title} (${movie.year}) - ${movie.genre} ${kedvencekGomb.outerHTML}</h4>`;
     filmekKontener.appendChild(filmdiv);
 });
+
+
+
